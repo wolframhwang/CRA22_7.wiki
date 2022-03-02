@@ -2,16 +2,16 @@ Welcome to the CRA22_7 wiki!
 
               interface
 DBOperator <---------------------------->DB(MOC 대체 가능)
-```C
-`enum class EInfoType{`
-`employeeNum,`
+
+`enum class EInfoType {
+     employeeNum,`
 `name,`
 `cl,`
 `phoneNum,`
 `birthday,`
 `certi,`
 `}`
-```
+
 typedef struct Employee {​
    int employeeNum;​
    string name;​
