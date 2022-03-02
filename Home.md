@@ -36,17 +36,15 @@ class DBOperator {
 public:
   DBOperator ();
   ~DBOperator ();
-  void ADD(Employee& employee);
-  void DEL(EInfoType einfotype, string target);
-  void SCH(EInfoType einfotype, string target);
-  void MOD(EInfoType einfotype, string from, string to);
+  bool ADD(Employee& employee);
+  int DEL(EInfoType einfotype, string target);
+  int SCH(EInfoType einfotype, string target);
+  int MOD(EInfoType einfotype, string from, string to);
 private:
   void print(vector<Employee> employee);
   bool isValidFormat();
   void parser();
-  bool save();
-  bool load();
 private:
-  vector<Employee> employee;
+  vector<Employee> retrievedEmployee;
 }
 ```
