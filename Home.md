@@ -3,7 +3,7 @@ Welcome to the CRA22_7 wiki!
                          interface
 DBOperator <---------------------------->DB(MOC 대체 가능)
 
-enum class EInfoType{
+`enum class EInfoType{
 employeeNum,
 name,
 cl,
@@ -43,4 +43,4 @@ public:
   void parser();
 private:
    ..
-}
+}`
