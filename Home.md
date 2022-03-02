@@ -44,7 +44,9 @@ private:
   void print(vector<Employee> employee);
   bool isValidFormat();
   void parser();
+  void loadInput();
 private:
+  ifstream input;
   vector<Employee> retrievedEmployee;
 }
 ```
