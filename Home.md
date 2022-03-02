@@ -4,14 +4,14 @@ Welcome to the CRA22_7 wiki!
 DBOperator <---------------------------->DB(MOC 대체 가능)
 
 ```C
-`enum class EInfoType {
-     employeeNum,`
-`name,`
-`cl,`
-`phoneNum,`
-`birthday,`
-`certi,`
-`}`
+enum class EInfoType {
+    employeeNum,
+    name,
+    cl,
+    phoneNum,
+    birthday,
+    certi,
+}
 
 typedef struct Employee {​
    int employeeNum;​
@@ -37,12 +37,16 @@ public:
   DBOperator ();
   ~DBOperator ();
   void ADD(Employee& employee);
-  void DEL();
-  void SCH();
-  void MOD();
+  void DEL(EInfoType einfotype, string target);
+  void SCH(EInfoType einfotype, string target);
+  void MOD(EInfoType einfotype, string from, string to);
+private:
+  void print(vector<Employee> employee);
   bool isValidFormat();
   void parser();
+  bool save();
+  bool load();
 private:
-   ..
-}`
+  vector<Employee> employee;
+}
 ```
